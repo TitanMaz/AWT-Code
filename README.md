@@ -64,26 +64,6 @@ pip install -r requirements.txt
 bash
 python awt_code.py
 
-🗂️ Project Structure
-text
-AWT-Code/
-│
-├── awt_code.py
-├── awt_agent.py
-├── awt_chat.py
-├── calculator.py
-│
-├── data/
-│
-├── agent_tests/
-│
-├── minigpt.py
-├── minigpt2.py
-│
-├── run_awt.bat
-│
-└── README.md
-
 🧰 Built With
 Python
 PyTorch

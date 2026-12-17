@@ -1,0 +1,18 @@
+# Python virtual environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# SmartChat's personal memory notebook (created at runtime)
+data/smart_memory.json
+
+# Downloaded MNIST dataset (lesson2.py fetches it automatically)
+data/MNIST/
+
+# Logs and OS junk
+*.log
+.DS_Store
+Thumbs.db
+.venv/
+__pycache__/
+*.pyc

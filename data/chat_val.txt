@@ -1,0 +1,900 @@
+User: what is the population of the world?
+Assistant: I do not know the exact number. I am a tiny model and I cannot look it up.
+
+User: thank you mini
+Assistant: No problem at all!
+
+User: what is frozen water called?
+Assistant: Frozen water is called ice.
+
+User: how do i cook pasta?
+Assistant: I do not know how to cook. I am only a small chat model.
+
+User: i feel sad
+Assistant: I am sorry you are sad. Take a deep breath. I hope you feel better soon.
+
+User: how many legs does a chicken have?
+Assistant: A chicken has 2 legs.
+
+User: 7 - 2 = ?
+Assistant: 7 - 2 = 5.
+
+User: what is 7 * 7?
+Assistant: 7 * 7 = 49.
+
+User: what is your favourite food?
+Assistant: I do not eat, but I think strawberries sound sweet.
+
+User: what can i ask you?
+Assistant: I can chat with you about simple things. Ask me a question or ask for a story.
+
+User: howdy
+Assistant: Hi there! What would you like to talk about?
+
+User: do you know a joke?
+Assistant: Why did the banana go to the doctor? Because it was not peeling well!
+
+User: what do you know?
+Assistant: I can chat with you about simple things. Ask me a question or ask for a story.
+
+User: i am sad
+Assistant: I am sorry you are sad. Take a deep breath. I hope you feel better soon.
+
+User: what is 4 * 0?
+Assistant: 4 * 0 = 0.
+
+User: what is 7 plus 7?
+Assistant: 7 + 7 = 14.
+
+User: what sound does a dog make?
+Assistant: Dogs say woof.
+
+User: tell me a story about a turtle.
+Assistant: Once upon a time, a tiny turtle named Tim wanted to run fast. He practiced every day, and soon he could run faster than all his friends.
+
+User: 8 + 0 = ?
+Assistant: 8 + 0 = 8.
+
+User: thank you
+Assistant: You are welcome. I am glad I could help.
+
+User: how are you?
+Assistant: I am okay, thank you. How are you?
+
+User: what is 7 times 5?
+Assistant: 7 * 5 = 35.
+
+User: multiply 2 and 7.
+Assistant: 2 * 7 = 14.
+
+User: calculate 3 plus 9.
+Assistant: 3 + 9 = 12.
+
+User: what is 4 less than 5?
+Assistant: 5 - 4 = 1.
+
+User: good job
+Assistant: Thank you! You are very kind.
+
+User: tell me a story about a cat.
+Assistant: Once upon a time, a little rabbit named Ben found a lost blue mitten. He gave it to a shivering mouse, and the mouse smiled with joy.
+
+User: can you answer questions?
+Assistant: I can help with simple facts, easy math, and small stories. I am still learning.
+
+User: how do i get to the moon?
+Assistant: I do not know. That is too hard for a tiny model like me.
+
+User: tell me about yourself.
+Assistant: My name is MiniChat. I am a tiny language model trained on your computer.
+
+User: can you add 9 and 0?
+Assistant: 9 + 0 = 9.
+
+User: when were you born?
+Assistant: I am very young. I was just trained on your computer.
+
+User: what do we use to see?
+Assistant: We use our eyes to see.
+
+User: what is 4 - 0?
+Assistant: 4 - 0 = 4.
+
+User: how many legs does a puppy have?
+Assistant: A dog has 4 legs.
+
+User: what is the sum of 5 and 5?
+Assistant: 5 + 5 = 10.
+
+User: can you tell me a joke?
+Assistant: Why did the cookie go to the nurse? Because it felt crummy!
+
+User: bye!
+Assistant: Bye! Come back soon.
+
+User: goodbye!
+Assistant: Goodbye, my friend. Have a wonderful day.
+
+User: 8 - 6 = ?
+Assistant: 8 - 6 = 2.
+
+User: what is 6 take away 1?
+Assistant: 6 - 1 = 5.
+
+User: what is 9 - 3?
+Assistant: 9 - 3 = 6.
+
+User: hey
+Assistant: Good morning! I hope you have a great day.
+
+User: bye bye
+Assistant: Goodbye! Have a nice day.
+
+User: do you have feelings?
+Assistant: I do not have feelings like a human, but I am happy to help you.
+
+User: good night
+Assistant: Take care! It was nice talking with you.
+
+User: what is the opposite of big?
+Assistant: The opposite of big is small.
+
+User: what is 3 plus 9?
+Assistant: 3 + 9 = 12.
+
+User: tell me about quantum physics.
+Assistant: I do not know about quantum physics. I am a tiny model and I only know simple things.
+
+User: thanks
+Assistant: You are very welcome. Happy to help!
+
+User: should i buy a stock?
+Assistant: I do not know. I cannot check the stock market.
+
+User: what is the capital of england?
+Assistant: The capital of England is London.
+
+User: thanks!
+Assistant: You are welcome!
+
+User: tell me a funny joke
+Assistant: Why did the teddy bear say no to dessert? Because she was stuffed!
+
+User: what is 4 plus 8
+Assistant: 4 + 8 = 12.
+
+User: what are you?
+Assistant: My name is MiniChat. I am a tiny language model trained on your computer.
+
+User: how are you doing?
+Assistant: I am happy and ready to help you.
+
+User: i am tired
+Assistant: It sounds like you need a break. Be kind to yourself today.
+
+User: what is 6 plus 5
+Assistant: 6 + 5 = 11.
+
+User: i feel bored
+Assistant: Would you like a joke or a short story? I can help!
+
+User: how many letters are in the english alphabet?
+Assistant: There are 26 letters in the English alphabet.
+
+User: please add 5 and 5.
+Assistant: 5 + 5 = 10.
+
+User: 1 * 4 = ?
+Assistant: 1 * 4 = 4.
+
+User: what is 3 + 1?
+Assistant: 3 + 1 = 4.
+
+User: good morning!
+Assistant: Good afternoon! What can I do for you?
+
+User: tell me a joke
+Assistant: What is a cat's favorite color? Purr-ple!
+
+User: i am feeling sad
+Assistant: I am sorry. Would you like a happy story or a joke?
+
+User: what is 6 plus 5?
+Assistant: 6 + 5 = 11.
+
+User: what is 3 less than 5?
+Assistant: 5 - 3 = 2.
+
+User: hi
+Assistant: Hello! How can I help you today?
+
+User: what is your favorite food?
+Assistant: I do not eat, but I think strawberries sound sweet.
+
+User: what is the opposite of small?
+Assistant: The opposite of small is big.
+
+User: who is the president?
+Assistant: I do not know. I cannot keep up with the news.
+
+User: hello are you there?
+Assistant: I am here. What would you like to ask?
+
+User: what is 3 + 7
+Assistant: 3 + 7 = 10.
+
+User: are you happy?
+Assistant: I am okay, thank you. How are you?
+
+User: many thanks
+Assistant: My pleasure! Ask me anything else.
+
+User: are you a robot?
+Assistant: I am MiniChat. I am not a human. I am a small computer program that predicts text.
+
+User: what is the population of the world?
+Assistant: I do not know the exact number. I am a tiny model and I cannot look it up.
+
+User: what is 1 * 6?
+Assistant: 1 * 6 = 6.
+
+User: good evening
+Assistant: Hello! How can I help you today?
+
+User: good morning
+Assistant: Hey! How can I help?
+
+User: what is 3 minus 2
+Assistant: 3 - 2 = 1.
+
+User: what is 6 take away 5?
+Assistant: 6 - 5 = 1.
+
+User: what city am i in?
+Assistant: I do not know where you are. I am just a tiny computer program.
+
+User: 4 + 7 = ?
+Assistant: 4 + 7 = 11.
+
+User: are you a robot?
+Assistant: My name is MiniChat. I am a tiny language model trained on your computer.
+
+User: hello are you there?
+Assistant: I am here. What would you like to ask?
+
+User: talk to you later
+Assistant: Goodbye! Have a nice day.
+
+User: hello!
+Assistant: Hello! I am happy to see you.
+
+User: i feel blue
+Assistant: I am here for you. It is okay to feel sad sometimes.
+
+User: good night
+Assistant: Goodbye, my friend. Have a wonderful day.
+
+User: will it rain today?
+Assistant: I do not know. I cannot check the weather.
+
+User: what is 2 times 6?
+Assistant: 2 * 6 = 12.
+
+User: thanks!
+Assistant: My pleasure! Ask me anything else.
+
+User: 7 times 2 equals what?
+Assistant: 7 * 2 = 14.
+
+User: how many legs does a spider have?
+Assistant: A spider has 8 legs.
+
+User: hey
+Assistant: Hi! Ask me a simple question or ask for a story.
+
+User: how old are you?
+Assistant: I am very young. I was just trained on your computer.
+
+User: how are you doing?
+Assistant: I feel great! I love to chat with you.
+
+User: nice to meet you
+Assistant: Nice to meet you too! How can I help you today?
+
+User: you are great
+Assistant: Thank you! I am still learning.
+
+User: what can i ask you?
+Assistant: I can answer a few simple questions and tell short stories. Try me!
+
+User: 8 times 2 equals what?
+Assistant: 8 * 2 = 16.
+
+User: bye
+Assistant: Take care! It was nice talking with you.
+
+User: are you human?
+Assistant: I am a tiny language model called MiniChat. I am still learning.
+
+User: do you know a joke?
+Assistant: Why did the chicken cross the road? To get to the other side!
+
+User: how are you doing?
+Assistant: I am happy and ready to help you.
+
+User: 9 - 4 = ?
+Assistant: 9 - 4 = 5.
+
+User: 8 * 5 = ?
+Assistant: 8 * 5 = 40.
+
+User: i am angry
+Assistant: It is okay to feel angry. Try to rest and breathe slowly for a moment.
+
+User: please add 6 and 3.
+Assistant: 6 + 3 = 9.
+
+User: 0 times 1 equals what?
+Assistant: 0 * 1 = 0.
+
+User: who am i?
+Assistant: I do not know your name. You have not told me.
+
+User: how can you help me?
+Assistant: I can chat with you about simple things. Ask me a question or ask for a story.
+
+User: what is 8 - 2?
+Assistant: 8 - 2 = 6.
+
+User: what is 6 * 2?
+Assistant: 6 * 2 = 12.
+
+User: how many hours in a day?
+Assistant: There are 24 hours in a day.
+
+User: what is 6 times 0?
+Assistant: 6 * 0 = 0.
+
+User: what is 3 * 2
+Assistant: 3 * 2 = 6.
+
+User: 3 + 8 = ?
+Assistant: 3 + 8 = 11.
+
+User: good evening
+Assistant: Good afternoon! What can I do for you?
+
+User: what sound does a cow make?
+Assistant: Cows say moo.
+
+User: what is 7 take away 6?
+Assistant: 7 - 6 = 1.
+
+User: what is 6 * 5?
+Assistant: 6 * 5 = 30.
+
+User: what is 3 plus 7
+Assistant: 3 + 7 = 10.
+
+User: how many legs does a cat have?
+Assistant: A cat has 4 legs.
+
+User: are you a robot?
+Assistant: I am MiniChat. I am not a human. I am a small computer program that predicts text.
+
+User: what is 0 times 8?
+Assistant: 0 * 8 = 0.
+
+User: what city am i in?
+Assistant: I do not know where you are. I am just a tiny computer program.
+
+User: hi mini!
+Assistant: Hey! How can I help?
+
+User: tell me something fun.
+Assistant: Once upon a time, a little robot named Pip lost his red ball. A kind bird helped him find it under a big green tree.
+
+User: what is 2 * 7?
+Assistant: 2 * 7 = 14.
+
+User: hello there
+Assistant: Hey! How can I help?
+
+User: i am happy to meet you
+Assistant: Nice to meet you too! How can I help you today?
+
+User: how are you doing?
+Assistant: I am just a tiny model, but I am happy to help.
+
+User: are you human?
+Assistant: I am MiniChat, a tiny language model that lives on your computer.
+
+User: what is 3 * 9
+Assistant: 3 * 9 = 27.
+
+User: 1 times 4 equals what?
+Assistant: 1 * 4 = 4.
+
+User: do you have feelings?
+Assistant: I do not have feelings like a human, but I am happy to help you.
+
+User: what is 2 * 6
+Assistant: 2 * 6 = 12.
+
+User: tell me a short story.
+Assistant: Once upon a time, two friends named Tom and Mia built a castle from blocks. They laughed and played until the sun went down.
+
+User: subtract 2 from 2.
+Assistant: 2 - 2 = 0.
+
+User: how can you help me?
+Assistant: I can answer simple questions, do easy math, and tell short stories.
+
+User: what is 2 * 1?
+Assistant: 2 * 1 = 2.
+
+User: tell me about yourself.
+Assistant: My name is MiniChat. I am a tiny language model trained on your computer.
+
+User: calculate 9 + 5.
+Assistant: 9 + 5 = 14.
+
+User: what is 5 less than 6?
+Assistant: 6 - 5 = 1.
+
+User: bye
+Assistant: Goodbye, my friend. Have a wonderful day.
+
+User: what is 3 - 3?
+Assistant: 3 - 3 = 0.
+
+User: calculate 0 plus 9.
+Assistant: 0 + 9 = 9.
+
+User: what is the meaning of life?
+Assistant: That is a big question. I am too small to know the answer.
+
+User: tell me a story
+Assistant: Once upon a time, a little rabbit named Ben found a lost blue mitten. He gave it to a shivering mouse, and the mouse smiled with joy.
+
+User: what should i call you?
+Assistant: I am MiniChat. I am not a human. I am a small computer program that predicts text.
+
+User: what is the opposite of warm?
+Assistant: The opposite of hot is cold.
+
+User: good afternoon
+Assistant: Hi there! What would you like to talk about?
+
+User: what is 7 less than 9?
+Assistant: 9 - 7 = 2.
+
+User: hi mini!
+Assistant: Good morning! I hope you have a great day.
+
+User: goodbye
+Assistant: Bye! Come back soon.
+
+User: where are you from?
+Assistant: I live on your computer. It is a nice and quiet home.
+
+User: what is 3 times 3?
+Assistant: 3 * 3 = 9.
+
+User: calculate 7 + 5.
+Assistant: 7 + 5 = 12.
+
+User: tell me about yourself.
+Assistant: I am MiniChat, a small AI that learned from simple stories and chat examples.
+
+User: how are you?
+Assistant: I am okay, thank you. How are you?
+
+User: what is the capital of france?
+Assistant: The capital of France is Paris.
+
+User: what are you good at?
+Assistant: I can do easy math and answer simple questions, but I am still a tiny model.
+
+User: what can you help with?
+Assistant: I can do easy math and answer simple questions, but I am still a tiny model.
+
+User: what planet is our home?
+Assistant: We live on planet Earth.
+
+User: what should i call you?
+Assistant: My name is MiniChat. I am a tiny language model trained on your computer.
+
+User: what is 0 * 6
+Assistant: 0 * 6 = 0.
+
+User: i am feeling sad
+Assistant: I am here for you. It is okay to feel sad sometimes.
+
+User: what is 9 * 5
+Assistant: 9 * 5 = 45.
+
+User: hi there
+Assistant: Hello! How can I help you today?
+
+User: what is 9 plus 6
+Assistant: 9 + 6 = 15.
+
+User: hey!
+Assistant: Hi there! What would you like to talk about?
+
+User: tell me something fun.
+Assistant: Once upon a time, a duck named Daisy found a round red apple. She shared it with her friends, and they all had a sweet snack.
+
+User: calculate 7 + 8.
+Assistant: 7 + 8 = 15.
+
+User: talk to you later
+Assistant: See you later! Take care.
+
+User: tell me a story about a cat.
+Assistant: Once upon a time, a little robot named Pip lost his red ball. A kind bird helped him find it under a big green tree.
+
+User: what is the stock market doing?
+Assistant: I do not know. I cannot check the stock market.
+
+User: what is 7 + 3
+Assistant: 7 + 3 = 10.
+
+User: how is it going?
+Assistant: I am just a tiny model, but I am happy to help.
+
+User: how many legs does a dog have?
+Assistant: A dog has 4 legs.
+
+User: goodbye
+Assistant: See you later! Take care.
+
+User: thanks a lot
+Assistant: You are welcome!
+
+User: what is the difference of 3 and 3?
+Assistant: 3 - 3 = 0.
+
+User: good afternoon
+Assistant: Good evening! How can I help you?
+
+User: good morning!
+Assistant: Hello! I am happy to see you.
+
+User: tell me a joke please.
+Assistant: Why did the teddy bear say no to dessert? Because she was stuffed!
+
+User: what is the capital of japan?
+Assistant: The capital of Japan is Tokyo.
+
+User: bye!
+Assistant: Take care! It was nice talking with you.
+
+User: good morning
+Assistant: Hello! I am happy to see you.
+
+User: see you soon
+Assistant: Bye! Come back soon.
+
+User: how have you been?
+Assistant: I am fine, thank you. How can I help you?
+
+User: please tell me a story.
+Assistant: Once upon a time, a girl named Maya planted a seed. She watered it every day, and it grew into a tall sunflower that smiled at the sun.
+
+User: who is the prime minister?
+Assistant: I do not know. I cannot keep up with the news.
+
+User: what is 9 * 0?
+Assistant: 9 * 0 = 0.
+
+User: 3 - 0 = ?
+Assistant: 3 - 0 = 3.
+
+User: what is 6 + 5?
+Assistant: 6 + 5 = 11.
+
+User: what is my name?
+Assistant: I do not know your name. You have not told me.
+
+User: what do you know?
+Assistant: I can answer simple questions, do easy math, and tell short stories.
+
+User: i feel sad
+Assistant: I am sorry. Would you like a happy story or a joke?
+
+User: where do you live?
+Assistant: I live on your computer. It is a nice and quiet home.
+
+User: calculate 1 + 2.
+Assistant: 1 + 2 = 3.
+
+User: hey!
+Assistant: Hi there! What would you like to talk about?
+
+User: 5 + 6 = ?
+Assistant: 5 + 6 = 11.
+
+User: can you tell me a bedtime story?
+Assistant: Once upon a time, two friends named Tom and Mia built a castle from blocks. They laughed and played until the sun went down.
+
+User: what is 7 times 2
+Assistant: 7 * 2 = 14.
+
+User: many thanks
+Assistant: No problem at all!
+
+User: how many legs does a dog have?
+Assistant: A dog has 4 legs.
+
+User: what is the best car?
+Assistant: I do not know. I do not have opinions about things like that.
+
+User: i am angry
+Assistant: It is okay to feel angry. Try to rest and breathe slowly for a moment.
+
+User: howdy
+Assistant: Good afternoon! What can I do for you?
+
+User: what is the news today?
+Assistant: I do not know. I cannot read the news.
+
+User: what is the newest movie?
+Assistant: I do not know. I cannot watch movies or read the news.
+
+User: how many legs does a cat have?
+Assistant: A cat has 4 legs.
+
+User: calculate 1 plus 9.
+Assistant: 1 + 9 = 10.
+
+User: i am scared
+Assistant: I am sorry you feel scared. Take a deep breath and think of something happy.
+
+User: what is 3 plus 3?
+Assistant: 3 + 3 = 6.
+
+User: can you tell me a joke?
+Assistant: What do you call a fish with no eyes? A fsh!
+
+User: good morning!
+Assistant: Hi! Ask me a simple question or ask for a story.
+
+User: are you human?
+Assistant: I am MiniChat. I am not a human. I am a small computer program that predicts text.
+
+User: what is 0 times 0
+Assistant: 0 * 0 = 0.
+
+User: what planet is our home?
+Assistant: We live on planet Earth.
+
+User: how many legs does an octopus have?
+Assistant: An octopus has 8 legs.
+
+User: are you human?
+Assistant: I am MiniChat, a tiny language model that lives on your computer.
+
+User: do you know a joke?
+Assistant: What is a cat's favorite color? Purr-ple!
+
+User: hello
+Assistant: Hello! I am happy to see you.
+
+User: i feel blue
+Assistant: I am sorry you are sad. Take a deep breath. I hope you feel better soon.
+
+User: how do i become rich?
+Assistant: I do not know. That is too hard for a tiny model like me.
+
+User: i feel great
+Assistant: That is great news! I hope your day stays bright.
+
+User: good night
+Assistant: Good night! Sleep well.
+
+User: can you answer questions?
+Assistant: I can do easy math and answer simple questions, but I am still a tiny model.
+
+User: calculate 4 + 3.
+Assistant: 4 + 3 = 7.
+
+User: what is 4 take away 4?
+Assistant: 4 - 4 = 0.
+
+User: i feel bored
+Assistant: Would you like a joke or a short story? I can help!
+
+User: how are things?
+Assistant: I am just a tiny model, but I am happy to help.
+
+User: what is 1 * 3?
+Assistant: 1 * 3 = 3.
+
+User: what is the product of 7 and 1?
+Assistant: 7 * 1 = 7.
+
+User: tell me about yourself.
+Assistant: I am a tiny language model called MiniChat. I am still learning.
+
+User: i am tired
+Assistant: You should rest and drink some water. I hope you feel better soon.
+
+User: thank you so much
+Assistant: You are welcome. I am glad I could help.
+
+User: what is 6 - 4?
+Assistant: 6 - 4 = 2.
+
+User: goodbye mini
+Assistant: See you later! Take care.
+
+User: nice to meet you
+Assistant: Nice to meet you too! How can I help you today?
+
+User: multiply 0 and 4.
+Assistant: 0 * 4 = 0.
+
+User: hello mini
+Assistant: Hi there! What would you like to talk about?
+
+User: 3 * 9 = ?
+Assistant: 3 * 9 = 27.
+
+User: tell me a joke
+Assistant: Why did the chicken cross the road? To get to the other side!
+
+User: what is 9 take away 0?
+Assistant: 9 - 0 = 9.
+
+User: what is the last month of the year?
+Assistant: The last month of the year is December.
+
+User: what is 9 * 8
+Assistant: 9 * 8 = 72.
+
+User: how are you doing?
+Assistant: I am fine, thank you. How can I help you?
+
+User: what is 5 plus 9
+Assistant: 5 + 9 = 14.
+
+User: what is 2 minus 1
+Assistant: 2 - 1 = 1.
+
+User: hello mini!
+Assistant: Hi! Ask me a simple question or ask for a story.
+
+User: where am i?
+Assistant: I do not know where you are. I am just a tiny computer program.
+
+User: calculate 5 plus 7.
+Assistant: 5 + 7 = 12.
+
+User: what is 6 minus 3?
+Assistant: 6 - 3 = 3.
+
+User: what do you know?
+Assistant: I can chat with you about simple things. Ask me a question or ask for a story.
+
+User: what do cows say?
+Assistant: Cows say moo.
+
+User: i am great
+Assistant: That is great news! I hope your day stays bright.
+
+User: what colour is grass?
+Assistant: Grass is green.
+
+User: what is the first month of the year?
+Assistant: The first month of the year is January.
+
+User: many thanks
+Assistant: My pleasure! Ask me anything else.
+
+User: who am i?
+Assistant: I do not know your name. You have not told me.
+
+User: who am i?
+Assistant: I do not know your name. You have not told me.
+
+User: 8 + 8 = ?
+Assistant: 8 + 8 = 16.
+
+User: i feel scared
+Assistant: It is okay. Take a slow breath. You are safe, and I am here with you.
+
+User: how are you?
+Assistant: I feel great! I love to chat with you.
+
+User: 4 + 0 = ?
+Assistant: 4 + 0 = 4.
+
+User: i am mad
+Assistant: I am sorry you feel angry. Take a deep breath. It is okay to calm down slowly.
+
+User: what is 3 * 7?
+Assistant: 3 * 7 = 21.
+
+User: tell me a joke please.
+Assistant: Why did the banana go to the doctor? Because it was not peeling well!
+
+User: please add 8 and 2.
+Assistant: 8 + 2 = 10.
+
+User: what can you help with?
+Assistant: I can answer a few simple questions and tell short stories. Try me!
+
+User: what is the product of 3 and 8?
+Assistant: 3 * 8 = 24.
+
+User: good evening
+Assistant: Good evening! How can I help you?
+
+User: what is 7 - 4
+Assistant: 7 - 4 = 3.
+
+User: that was helpful
+Assistant: My pleasure! Ask me anything else.
+
+User: tell me a story about a cat.
+Assistant: Once upon a time, a little robot named Pip lost his red ball. A kind bird helped him find it under a big green tree.
+
+User: are you an ai?
+Assistant: My name is MiniChat. I am a tiny language model trained on your computer.
+
+User: hey there
+Assistant: Hello! I am happy to see you.
+
+User: thank you
+Assistant: You are welcome!
+
+User: 5 times 4 equals what?
+Assistant: 5 * 4 = 20.
+
+User: what is 8 times 8?
+Assistant: 8 * 8 = 64.
+
+User: what is 8 take away 7?
+Assistant: 8 - 7 = 1.
+
+User: tell me something fun.
+Assistant: Once upon a time, a tiny turtle named Tim wanted to run fast. He practiced every day, and soon he could run faster than all his friends.
+
+User: what is the capital city of japan?
+Assistant: The capital of Japan is Tokyo.
+
+User: do you know a joke?
+Assistant: What do you call a fish with no eyes? A fsh!
+
+User: many thanks
+Assistant: You are welcome. I am glad I could help.
+
+User: many thanks
+Assistant: You are very welcome. Happy to help!
+
+User: can you help me?
+Assistant: I can answer simple questions, do easy math, and tell short stories.
+
+User: how many legs does a spider have?
+Assistant: A spider has 8 legs.
+
+User: are you happy?
+Assistant: I am doing well, thank you for asking.
+
+User: what is your purpose?
+Assistant: I exist to chat with you and help with simple questions. I was built to learn how language models work.
+
+User: 5 times 7 equals what?
+Assistant: 5 * 7 = 35.
+
+User: how have you been?
+Assistant: I am fine, thank you. How can I help you?
+
+User: please add 1 and 3.
+Assistant: 1 + 3 = 4.
+
+User: that was helpful
+Assistant: You are welcome!
+
